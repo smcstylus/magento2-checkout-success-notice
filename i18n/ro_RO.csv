@@ -1,0 +1,37 @@
+What it does,Ce face
+Instructions after the order,Instrucțiuni după comandă
+"The page shown right after the order gets the payment method title and its instructions, as the order email and the customer account already show them.","Pagina afișată imediat după comandă primește titlul metodei de plată și instrucțiunile ei, așa cum le arată deja emailul comenzii și contul clientului."
+Text you already have,Text pe care îl aveți deja
+"The text is the Instructions field of the payment method, per store view. One place to edit it for the page, the email and the account.","Textul este câmpul Instructions al metodei de plată, pe store view. Un singur loc de editat pentru pagină, email și cont."
+Only where needed,Doar unde trebuie
+"Card, PayPal and other methods without instructions show nothing extra.","Cardul, PayPal și celelalte metode fără instrucțiuni nu afișează nimic în plus."
+Install,Instalare
+"Run setup:upgrade, then setup:di:compile in production mode. Nothing to configure in the module.","Rulați setup:upgrade, apoi setup:di:compile în modul producție. Nimic de configurat în modul."
+Write the instructions,Scrieți instrucțiunile
+"Stores > Configuration > Sales > Payment Methods, for example Bank Transfer Payment > Instructions, at the store view scope for each language.","Stores > Configuration > Sales > Payment Methods, de exemplu Bank Transfer Payment > Instructions, la nivel de store view pentru fiecare limbă."
+Check,Verificare
+Place an order with that payment method: the success page shows the method title and the instructions under the order number.,Plasați o comandă cu acea metodă de plată: pagina de succes arată titlul metodei și instrucțiunile sub numărul comenzii.
+What it shows,Ce afișează
+"Offline payment methods such as Bank Transfer Payment and Cash On Delivery have an Instructions field: the account to pay into, the reference to write, when the order ships. Magento prints it in the order confirmation email and on the order page of the customer account, but not on the page the customer sees right after placing the order, where it is needed most.","Metodele de plată offline, ca Bank Transfer Payment și Cash On Delivery, au un câmp Instructions: contul în care se plătește, referința de scris, când pleacă comanda. Magento îl afișează în emailul de confirmare și pe pagina comenzii din contul clientului, dar nu pe pagina pe care clientul o vede imediat după comandă, unde e cel mai necesar."
+"The module adds it there, under the order number: the payment method title in bold and the instructions below, in the theme's info message style.","Modulul îl adaugă acolo, sub numărul comenzii: titlul metodei de plată îngroșat și instrucțiunile dedesubt, în stilul mesajelor informative ale temei."
+Where the text comes from,De unde vine textul
+"The text is read the way Magento reads it for the email: the instructions kept on the order when it was placed, else the Instructions field of the method for that store view. Edit it in Stores > Configuration > Sales > Payment Methods, at the store view scope for each language.","Textul se citește la fel cum îl citește Magento pentru email: instrucțiunile păstrate pe comandă la plasare, altfel câmpul Instructions al metodei pentru acel store view. Se editează în Stores > Configuration > Sales > Payment Methods, la nivel de store view pentru fiecare limbă."
+"A method without instructions (card, PayPal, Braintree...) shows nothing extra.","O metodă fără instrucțiuni (card, PayPal, Braintree...) nu afișează nimic în plus."
+"Line breaks in the field are kept; HTML is shown as text, as in the email.","Rândurile noi din câmp se păstrează; HTML-ul se afișează ca text, ca în email."
+Changing the field later does not change orders already placed: they keep the text they were placed with.,Schimbarea ulterioară a câmpului nu modifică comenzile deja plasate: ele păstrează textul cu care au fost plasate.
+Install and check,Instalare și verificare
+Then place an order with a method that has instructions. The success page shows them under the order number.,Apoi plasați o comandă cu o metodă care are instrucțiuni. Pagina de succes le arată sub numărul comenzii.
+Troubleshooting,Depanare
+Symptom,Simptom
+Cause and fix,Cauză și soluție
+Nothing shows after a bank transfer order,Nu apare nimic după o comandă cu transfer bancar
+The Instructions field is empty for that store view. Fill it in at the store view scope.,Câmpul Instructions este gol pentru acel store view. Completați-l la nivel de store view.
+The text shows twice,Textul apare de două ori
+Another module or the theme prints the instructions too. Turn that one off.,Un alt modul sau tema afișează și ele instrucțiunile. Opriți-l pe acela.
+SMCstylus Checkout Success Notice - About,SMCstylus Checkout Success Notice - Despre
+SMCstylus Checkout Success Notice - Help,SMCstylus Checkout Success Notice - Ajutor
+SMCstylus Modules,Module SMCstylus
+Checkout Success Notice,Checkout Success Notice
+Help,Ajutor
+About Page,Pagina Despre
+About,Despre

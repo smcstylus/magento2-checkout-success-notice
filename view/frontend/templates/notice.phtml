@@ -1,0 +1,26 @@
+<?php
+/**
+ * SMCstylus_CheckoutSuccessNotice – Payment instructions on the success page.
+ *
+ * Styled by the theme's own info message.
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-checkout-success-notice
+ *
+ * @var \SMCstylus\CheckoutSuccessNotice\Block\Notice $block
+ * @var \Magento\Framework\Escaper $escaper
+ */
+
+$notice = $block->getNotice();
+if ($notice === null) {
+    return;
+}
+?>
+<div class="message info smc-checkout-success-notice" role="status">
+    <div>
+        <strong><?= $escaper->escapeHtml($notice['title']) ?></strong><br>
+        <?= /* @noEscape */ nl2br($escaper->escapeHtml($notice['text'])) ?>
+    </div>
+</div>

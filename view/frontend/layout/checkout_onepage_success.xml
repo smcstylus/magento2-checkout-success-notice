@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * SMCstylus_CheckoutSuccessNotice – Success page layout.
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-checkout-success-notice
+ *
+ * In Magento's own slot for extra order information, under the order number.
+ */
+-->
+<page xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
+    <body>
+        <referenceContainer name="order.success.additional.info">
+            <block class="SMCstylus\CheckoutSuccessNotice\Block\Notice"
+                   name="smcstylus.checkout.success.notice"
+                   template="SMCstylus_CheckoutSuccessNotice::notice.phtml"
+                   cacheable="false"/>
+        </referenceContainer>
+    </body>
+</page>

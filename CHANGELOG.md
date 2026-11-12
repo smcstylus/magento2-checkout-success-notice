@@ -1,0 +1,15 @@
+# Changelog
+
+All notable changes to this module are documented in this file.
+
+The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
+
+## [1.0.0] - 2026-11-12
+
+### Added
+
+- First public release, under the MIT licence: shows the payment method title and its
+  instructions (Bank Transfer Payment, Cash On Delivery and any method with an Instructions field)
+  on the checkout success page, where Magento leaves them out although the order email and the
+  customer account show them. The text is read as Magento reads it for the email; methods without
+  instructions show nothing extra. Needs SMCstylus Main Core 1.27.0 or later.

@@ -1,0 +1,37 @@
+What it does,Cosa fa
+Instructions after the order,Istruzioni dopo l'ordine
+"The page shown right after the order gets the payment method title and its instructions, as the order email and the customer account already show them.","La pagina mostrata subito dopo l'ordine riceve il titolo del metodo di pagamento e le sue istruzioni, come già le mostrano l'e-mail dell'ordine e l'account cliente."
+Text you already have,Un testo che avete già
+"The text is the Instructions field of the payment method, per store view. One place to edit it for the page, the email and the account.","Il testo è il campo Instructions del metodo di pagamento, per store view. Un solo punto da modificare per la pagina, l'e-mail e l'account."
+Only where needed,Solo dove serve
+"Card, PayPal and other methods without instructions show nothing extra.","Carta, PayPal e gli altri metodi senza istruzioni non mostrano nulla in più."
+Install,Installazione
+"Run setup:upgrade, then setup:di:compile in production mode. Nothing to configure in the module.","Eseguite setup:upgrade, poi setup:di:compile in modalità produzione. Nulla da configurare nel modulo."
+Write the instructions,Scrivete le istruzioni
+"Stores > Configuration > Sales > Payment Methods, for example Bank Transfer Payment > Instructions, at the store view scope for each language.","Stores > Configuration > Sales > Payment Methods, per esempio Bank Transfer Payment > Instructions, a livello di store view per ogni lingua."
+Check,Verifica
+Place an order with that payment method: the success page shows the method title and the instructions under the order number.,Effettuate un ordine con quel metodo di pagamento: la pagina di conferma mostra il titolo del metodo e le istruzioni sotto il numero d'ordine.
+What it shows,Cosa mostra
+"Offline payment methods such as Bank Transfer Payment and Cash On Delivery have an Instructions field: the account to pay into, the reference to write, when the order ships. Magento prints it in the order confirmation email and on the order page of the customer account, but not on the page the customer sees right after placing the order, where it is needed most.","I metodi di pagamento offline come Bank Transfer Payment e Cash On Delivery hanno un campo Instructions: il conto su cui pagare, la causale da indicare, quando parte l'ordine. Magento lo mostra nell'e-mail di conferma e nella pagina dell'ordine dell'account cliente, ma non nella pagina che il cliente vede subito dopo l'ordine, dove serve di più."
+"The module adds it there, under the order number: the payment method title in bold and the instructions below, in the theme's info message style.","Il modulo lo aggiunge lì, sotto il numero d'ordine: il titolo del metodo di pagamento in grassetto e sotto le istruzioni, nello stile dei messaggi informativi del tema."
+Where the text comes from,Da dove viene il testo
+"The text is read the way Magento reads it for the email: the instructions kept on the order when it was placed, else the Instructions field of the method for that store view. Edit it in Stores > Configuration > Sales > Payment Methods, at the store view scope for each language.","Il testo viene letto come Magento lo legge per l'e-mail: le istruzioni salvate sull'ordine al momento dell'acquisto, altrimenti il campo Instructions del metodo per quella store view. Si modifica in Stores > Configuration > Sales > Payment Methods, a livello di store view per ogni lingua."
+"A method without instructions (card, PayPal, Braintree...) shows nothing extra.","Un metodo senza istruzioni (carta, PayPal, Braintree...) non mostra nulla in più."
+"Line breaks in the field are kept; HTML is shown as text, as in the email.","Gli a capo del campo vengono mantenuti; l'HTML viene mostrato come testo, come nell'e-mail."
+Changing the field later does not change orders already placed: they keep the text they were placed with.,Modificare il campo in seguito non cambia gli ordini già effettuati: mantengono il testo con cui sono stati effettuati.
+Install and check,Installazione e verifica
+Then place an order with a method that has instructions. The success page shows them under the order number.,Poi effettuate un ordine con un metodo che ha istruzioni. La pagina di conferma le mostra sotto il numero d'ordine.
+Troubleshooting,Risoluzione dei problemi
+Symptom,Sintomo
+Cause and fix,Causa e soluzione
+Nothing shows after a bank transfer order,Non compare nulla dopo un ordine con bonifico
+The Instructions field is empty for that store view. Fill it in at the store view scope.,Il campo Instructions è vuoto per quella store view. Compilatelo a livello di store view.
+The text shows twice,Il testo compare due volte
+Another module or the theme prints the instructions too. Turn that one off.,Un altro modulo o il tema mostra anch'esso le istruzioni. Disattivatelo.
+SMCstylus Checkout Success Notice - About,SMCstylus Checkout Success Notice - Informazioni
+SMCstylus Checkout Success Notice - Help,SMCstylus Checkout Success Notice - Guida
+SMCstylus Modules,Moduli SMCstylus
+Checkout Success Notice,Checkout Success Notice
+Help,Guida
+About Page,Pagina Informazioni
+About,Informazioni

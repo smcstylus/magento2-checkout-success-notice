@@ -1,0 +1,40 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * SMCstylus_CheckoutSuccessNotice – Admin Menu Configuration.
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-checkout-success-notice
+ *
+ *  • Checkout Success Notice (non-clickable section)
+ *      ├ Help (the manual)
+ *      └ About (what it shows, and for which payment methods)
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Backend:etc/menu.xsd">
+    <menu>
+        <add id="SMCstylus_CheckoutSuccessNotice::section"
+             title="Checkout Success Notice"
+             module="SMCstylus_CheckoutSuccessNotice"
+             parent="SMCstylus_MainCore::root"
+             sortOrder="205"
+             resource="Magento_Backend::admin"/>
+        <add id="SMCstylus_CheckoutSuccessNotice::help"
+             title="Help"
+             module="SMCstylus_CheckoutSuccessNotice"
+             parent="SMCstylus_CheckoutSuccessNotice::section"
+             action="smccheckoutsuccessnotice/help/index"
+             sortOrder="206"
+             resource="SMCstylus_CheckoutSuccessNotice::help"/>
+        <add id="SMCstylus_CheckoutSuccessNotice::about"
+             title="About"
+             module="SMCstylus_CheckoutSuccessNotice"
+             parent="SMCstylus_CheckoutSuccessNotice::section"
+             action="smccheckoutsuccessnotice/about/index"
+             sortOrder="207"
+             resource="SMCstylus_CheckoutSuccessNotice::about"/>
+    </menu>
+</config>

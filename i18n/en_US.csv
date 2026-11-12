@@ -1,0 +1,37 @@
+What it does,What it does
+Instructions after the order,Instructions after the order
+"The page shown right after the order gets the payment method title and its instructions, as the order email and the customer account already show them.","The page shown right after the order gets the payment method title and its instructions, as the order email and the customer account already show them."
+Text you already have,Text you already have
+"The text is the Instructions field of the payment method, per store view. One place to edit it for the page, the email and the account.","The text is the Instructions field of the payment method, per store view. One place to edit it for the page, the email and the account."
+Only where needed,Only where needed
+"Card, PayPal and other methods without instructions show nothing extra.","Card, PayPal and other methods without instructions show nothing extra."
+Install,Install
+"Run setup:upgrade, then setup:di:compile in production mode. Nothing to configure in the module.","Run setup:upgrade, then setup:di:compile in production mode. Nothing to configure in the module."
+Write the instructions,Write the instructions
+"Stores > Configuration > Sales > Payment Methods, for example Bank Transfer Payment > Instructions, at the store view scope for each language.","Stores > Configuration > Sales > Payment Methods, for example Bank Transfer Payment > Instructions, at the store view scope for each language."
+Check,Check
+Place an order with that payment method: the success page shows the method title and the instructions under the order number.,Place an order with that payment method: the success page shows the method title and the instructions under the order number.
+What it shows,What it shows
+"Offline payment methods such as Bank Transfer Payment and Cash On Delivery have an Instructions field: the account to pay into, the reference to write, when the order ships. Magento prints it in the order confirmation email and on the order page of the customer account, but not on the page the customer sees right after placing the order, where it is needed most.","Offline payment methods such as Bank Transfer Payment and Cash On Delivery have an Instructions field: the account to pay into, the reference to write, when the order ships. Magento prints it in the order confirmation email and on the order page of the customer account, but not on the page the customer sees right after placing the order, where it is needed most."
+"The module adds it there, under the order number: the payment method title in bold and the instructions below, in the theme's info message style.","The module adds it there, under the order number: the payment method title in bold and the instructions below, in the theme's info message style."
+Where the text comes from,Where the text comes from
+"The text is read the way Magento reads it for the email: the instructions kept on the order when it was placed, else the Instructions field of the method for that store view. Edit it in Stores > Configuration > Sales > Payment Methods, at the store view scope for each language.","The text is read the way Magento reads it for the email: the instructions kept on the order when it was placed, else the Instructions field of the method for that store view. Edit it in Stores > Configuration > Sales > Payment Methods, at the store view scope for each language."
+"A method without instructions (card, PayPal, Braintree...) shows nothing extra.","A method without instructions (card, PayPal, Braintree...) shows nothing extra."
+"Line breaks in the field are kept; HTML is shown as text, as in the email.","Line breaks in the field are kept; HTML is shown as text, as in the email."
+Changing the field later does not change orders already placed: they keep the text they were placed with.,Changing the field later does not change orders already placed: they keep the text they were placed with.
+Install and check,Install and check
+Then place an order with a method that has instructions. The success page shows them under the order number.,Then place an order with a method that has instructions. The success page shows them under the order number.
+Troubleshooting,Troubleshooting
+Symptom,Symptom
+Cause and fix,Cause and fix
+Nothing shows after a bank transfer order,Nothing shows after a bank transfer order
+The Instructions field is empty for that store view. Fill it in at the store view scope.,The Instructions field is empty for that store view. Fill it in at the store view scope.
+The text shows twice,The text shows twice
+Another module or the theme prints the instructions too. Turn that one off.,Another module or the theme prints the instructions too. Turn that one off.
+SMCstylus Checkout Success Notice - About,SMCstylus Checkout Success Notice - About
+SMCstylus Checkout Success Notice - Help,SMCstylus Checkout Success Notice - Help
+SMCstylus Modules,SMCstylus Modules
+Checkout Success Notice,Checkout Success Notice
+Help,Help
+About Page,About Page
+About,About
