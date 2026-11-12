@@ -4,6 +4,13 @@ All notable changes to this module are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.0.1] - 2026-11-12
+
+### Fixed
+
+- The About and Help pages and the README give the full path to the Instructions field:
+  Payment Methods → Other Payment Methods → the method, with the scope switched to each store view.
+
 ## [1.0.0] - 2026-11-12
 
 ### Added

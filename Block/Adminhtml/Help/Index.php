@@ -69,7 +69,7 @@ class Index extends AbstractHelp
                 'id' => 'text',
                 'title' => (string)__('Where the text comes from'),
                 'blocks' => [
-                    ['type' => 'p', 'text' => (string)__('The text is read the way Magento reads it for the email: the instructions kept on the order when it was placed, else the Instructions field of the method for that store view. Edit it in Stores > Configuration > Sales > Payment Methods, at the store view scope for each language.')],
+                    ['type' => 'p', 'text' => (string)__('The text is read the way Magento reads it for the email: the instructions kept on the order when it was placed, else the Instructions field of the method for that store view. Edit it in Stores > Configuration > Sales > Payment Methods: open Other Payment Methods, then the method (Bank Transfer Payment, Cash On Delivery Payment), and fill in Instructions. Switch the scope, top left, to the store view of each language and clear Use Website, so each language gets its own text.')],
                     ['type' => 'ul', 'items' => [
                         (string)__('A method without instructions (card, PayPal, Braintree...) shows nothing extra.'),
                         (string)__('Line breaks in the field are kept; HTML is shown as text, as in the email.'),
@@ -90,7 +90,7 @@ class Index extends AbstractHelp
                 'title' => (string)__('Troubleshooting'),
                 'blocks' => [
                     ['type' => 'table', 'head' => [(string)__('Symptom'), (string)__('Cause and fix')], 'rows' => [
-                        [(string)__('Nothing shows after a bank transfer order'), (string)__('The Instructions field is empty for that store view. Fill it in at the store view scope.')],
+                        [(string)__('Nothing shows after a bank transfer order'), (string)__('The Instructions field is empty for that store view. Fill it in under Other Payment Methods, with the scope switched to that store view.')],
                         [(string)__('The text shows twice'), (string)__('Another module or the theme prints the instructions too. Turn that one off.')],
                     ]],
                 ],

@@ -72,7 +72,7 @@ class Index extends AbstractAbout
             ],
             [
                 'title' => (string)__('Write the instructions'),
-                'text' => (string)__('Stores > Configuration > Sales > Payment Methods, for example Bank Transfer Payment > Instructions, at the store view scope for each language.'),
+                'text' => (string)__('Stores > Configuration > Sales > Payment Methods, then open Other Payment Methods > Bank Transfer Payment (or Cash On Delivery Payment) > Instructions. Switch the scope, top left, to the store view of each language and clear Use Website.'),
             ],
             [
                 'title' => (string)__('Check'),

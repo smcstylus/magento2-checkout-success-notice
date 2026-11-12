@@ -121,8 +121,12 @@ order number.
 ## Configuration
 
 The module has no settings of its own. The text is the **Instructions** field of each payment
-method: **Stores → Configuration → Sales → Payment Methods**, for example **Bank Transfer Payment →
-Instructions**, set at the store view scope for each language.
+method:
+
+1. **Stores → Configuration → Sales → Payment Methods**.
+2. Open **Other Payment Methods**, then **Bank Transfer Payment** (or **Cash On Delivery Payment**).
+3. Switch the scope, top left, to the store view of a language, clear **Use Website** next to
+   **Instructions** and write the text. Repeat for each language.
 
 - Line breaks are kept; HTML is shown as text, as in the email.
 - Orders keep the text they were placed with, so a later change applies to new orders.
