@@ -4,6 +4,18 @@ All notable changes to this module are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.0.2] - 2026-11-12
+
+### Added
+
+- A Configure button on the About and Help pages that opens Stores > Configuration > Sales >
+  Payment Methods.
+
+### Fixed
+
+- The setup texts say where Other Payment Methods is: at the end of the Payment Methods page,
+  after the PayPal and Braintree blocks.
+
 ## [1.0.1] - 2026-11-12
 
 ### Fixed

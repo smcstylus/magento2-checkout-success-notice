@@ -40,7 +40,7 @@ class Index extends AbstractHelp
      */
     public function getConfigUrl(): ?string
     {
-        return null;
+        return $this->getUrl('adminhtml/system_config/edit', ['section' => 'payment']);
     }
 
     /**
@@ -69,7 +69,7 @@ class Index extends AbstractHelp
                 'id' => 'text',
                 'title' => (string)__('Where the text comes from'),
                 'blocks' => [
-                    ['type' => 'p', 'text' => (string)__('The text is read the way Magento reads it for the email: the instructions kept on the order when it was placed, else the Instructions field of the method for that store view. Edit it in Stores > Configuration > Sales > Payment Methods: open Other Payment Methods, then the method (Bank Transfer Payment, Cash On Delivery Payment), and fill in Instructions. Switch the scope, top left, to the store view of each language and clear Use Website, so each language gets its own text.')],
+                    ['type' => 'p', 'text' => (string)__('The text is read the way Magento reads it for the email: the instructions kept on the order when it was placed, else the Instructions field of the method for that store view. Edit it with the Configure button above (Stores > Configuration > Sales > Payment Methods): at the end of the page, after the PayPal and Braintree blocks, open Other Payment Methods, then the method (Bank Transfer Payment, Cash On Delivery Payment), and fill in Instructions. Switch the scope, top left, to the store view of each language and clear Use Website, so each language gets its own text.')],
                     ['type' => 'ul', 'items' => [
                         (string)__('A method without instructions (card, PayPal, Braintree...) shows nothing extra.'),
                         (string)__('Line breaks in the field are kept; HTML is shown as text, as in the email.'),

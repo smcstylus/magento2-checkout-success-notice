@@ -36,6 +36,16 @@ class Index extends AbstractAbout
     }
 
     /**
+     * Payment Methods, where each method's Instructions field is.
+     *
+     * @return string|null
+     */
+    public function getConfigUrl(): ?string
+    {
+        return $this->getUrl('adminhtml/system_config/edit', ['section' => 'payment']);
+    }
+
+    /**
      * @inheritdoc
      */
     public function getHelpUrl(): ?string
@@ -72,7 +82,7 @@ class Index extends AbstractAbout
             ],
             [
                 'title' => (string)__('Write the instructions'),
-                'text' => (string)__('Stores > Configuration > Sales > Payment Methods, then open Other Payment Methods > Bank Transfer Payment (or Cash On Delivery Payment) > Instructions. Switch the scope, top left, to the store view of each language and clear Use Website.'),
+                'text' => (string)__('Configure (Stores > Configuration > Sales > Payment Methods), then at the end of the page open Other Payment Methods > Bank Transfer Payment (or Cash On Delivery Payment) > Instructions. Switch the scope, top left, to the store view of each language and clear Use Website.'),
             ],
             [
                 'title' => (string)__('Check'),

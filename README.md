@@ -123,8 +123,10 @@ order number.
 The module has no settings of its own. The text is the **Instructions** field of each payment
 method:
 
-1. **Stores → Configuration → Sales → Payment Methods**.
-2. Open **Other Payment Methods**, then **Bank Transfer Payment** (or **Cash On Delivery Payment**).
+1. **Stores → Configuration → Sales → Payment Methods** (the **Configure** button on the module's
+   About and Help pages opens it).
+2. At the end of the page, after the PayPal and Braintree blocks, open **Other Payment Methods**,
+   then **Bank Transfer Payment** (or **Cash On Delivery Payment**).
 3. Switch the scope, top left, to the store view of a language, clear **Use Website** next to
    **Instructions** and write the text. Repeat for each language.
 

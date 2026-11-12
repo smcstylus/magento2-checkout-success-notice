@@ -2,7 +2,7 @@
     "name": "smcstylus/module-checkout-success-notice",
     "description": "SMCstylus Checkout Success Notice (Magento 2) – shows the payment method instructions (bank transfer, cash on delivery and any method with an Instructions field) on the page right after the order, where Magento leaves them out although the order email and the customer account show them.",
     "type": "magento2-module",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "license": "MIT",
     "require": {
         "php": "~8.1.0||~8.2.0",
