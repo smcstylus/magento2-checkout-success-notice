@@ -162,6 +162,7 @@ bin/magento cache:flush
 - Repository: <https://github.com/smcstylus/magento2-checkout-success-notice>
 - Changelog: [CHANGELOG.md](CHANGELOG.md)
 - Issues: <https://github.com/smcstylus/magento2-checkout-success-notice/issues>
+- Packagist: <https://packagist.org/packages/smcstylus/module-checkout-success-notice>
 
 ## License
 
